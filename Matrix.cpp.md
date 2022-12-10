@@ -1,4 +1,4 @@
-_## **This page notes basic function for Matrix function**_
+# _This page notes basic function for Matrix function_
 # createMat()
 
 Create Matrix
