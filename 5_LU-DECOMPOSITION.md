@@ -136,7 +136,21 @@ vector x =
        3.366614
        4.347614
 ```
+## fwdSub()
 
+Solving Lower Matrix
+
+LUdecomp() 함수에서 반환 받은 L, U행렬 solveLU() 함수 안에서 각각 L과 y에 넣어 Ly=b 방정식에서 y 행렬을 반환한다.
+
+```c++
+Matrix fwdSub(Matrix L, Matrix b, Matrix y);
+```
+
+**Parameters**
+
++ U : Upper Matrix form. (nxn)
++ b : Vector (nx1)
++ y : Answers  (nx1)
 
 
 
