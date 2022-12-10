@@ -1,4 +1,4 @@
-## gaussElim()
+# gaussElim()
 
 Transform the linear system into an equivalent form with an upper and lower triangular matrix
 
@@ -78,7 +78,7 @@ P =
 
 
 
-## backSub()
+# backSub()
 
 Solve Upper Matrix 
 
