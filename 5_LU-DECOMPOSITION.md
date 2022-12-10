@@ -1,4 +1,4 @@
-## LUdecomp()
+# LUdecomp()
 
 Decompose Matrix A into L and U
 
@@ -64,7 +64,7 @@ matrix P =
        0.000000        0.000000        0.000000        0.000000        1.000000
 ```
 
-## solveLU()
+# solveLU()
 
 Solve Matrix which is decomposed LU
 
@@ -136,7 +136,7 @@ vector x =
        3.366614
        4.347614
 ```
-## fwdSub()
+# fwdSub()
 
 Solving Lower Matrix
 
