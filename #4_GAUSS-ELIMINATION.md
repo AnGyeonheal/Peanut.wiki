@@ -142,4 +142,15 @@ vector x =
      -19.770000
       -5.770000
 ```
+# invMat()
 
+Get inverse Matrix
+
+```c++
+double invMat(Matrix A, Matrix Ainv);
+```
+
+**Parameters**
+
++ A : Input Matrix which want to get inverse Matrix.
++ Ainv : Output Matrix (inversed Matrix of Matrix A)
