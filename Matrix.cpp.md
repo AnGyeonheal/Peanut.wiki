@@ -1,4 +1,5 @@
-### createMat()
+## **This page notes basic function for Matrix function**
+# createMat()
 
 Create Matrix
 
@@ -6,7 +7,35 @@ Create Matrix
 Matrix	createMat(int _rows, int _cols);
 ```
 
-### freeMat()
+# arr2Mat()
+
+Transfer array elements to Matrix
+
+```c++
+Matrix   arr2Mat(double* _1Darray, int _rows, int _cols)
+```
+
+**Parameters**
+
++ _1Darray : Array which want to move elements
++ _rows : Matrix 행의 개수
++ _cols : Matrix 열의 개수
+
+example code :
+
+```c++
+	double a[] = { 1,2,3,4,5,6 };
+	Matrix b = arr2Mat(a, 3, 2);
+```
+
+```
+b =
+       1.000000        2.000000
+       3.000000        4.000000
+       5.000000        6.000000
+```
+
+# freeMat()
 
 Deallocate Memory
 
@@ -14,11 +43,11 @@ Deallocate Memory
 void	freeMat(Matrix _A);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form. (Should be nxn square.)
 
-### txt2Mat()
+# txt2Mat()
 
 Bring .txt File to Matrix
 
@@ -26,7 +55,7 @@ Bring .txt File to Matrix
 Matrix	txt2Mat(std::string _filePath, std::string _fileName);
 ```
 
-### printMat()
+# printMat()
 
 Print the Matrix
 
@@ -34,12 +63,12 @@ Print the Matrix
 void	printMat(Matrix _A, const char* _name);
 ```
 
-#### Parametersc
+**Parametersc**
 
 + _A : Matrix form.
 + char*_name: Explaining what this Matrix is.
 
-### initMat()
+# initMat()
 
 Initialize Matrix elements
 
@@ -47,12 +76,12 @@ Initialize Matrix elements
 void	initMat(Matrix _A, double _val);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form. (Should be nxn square.)
 + _val : Initializing Matrix element with this value.
 
-### zeros()
+# zeros()
 
 Create matrix of all zeros
 
@@ -60,12 +89,12 @@ Create matrix of all zeros
 Matrix	zeros(int _rows, int _cols);
 ```
 
-#### Parameters
+**Parameters**
 
 + _rows : Set the number of rows
 + _cols : Set the number of cols
 
-### eye()
+# eye()
 
 Create identity Matrix
 
@@ -73,12 +102,12 @@ Create identity Matrix
 Matrix	eye(int _rows, int _cols);
 ```
 
-#### Parameters
+**Parameters**
 
 + _rows : Set the number of rows
 + _cols : Set the number of cols
 
-### transpose()
+# transpose()
 
 Transpose the Matrix
 
@@ -86,11 +115,11 @@ Transpose the Matrix
 Matrix	transpose(Matrix _A);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form. (Should be nxn square.)
 
-### copyMat()
+# copyMat()
 
 Copy the Matrix
 
@@ -98,11 +127,11 @@ Copy the Matrix
 Matrix	copyMat(Matrix _A)
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form. (Should be nxn square.)
 
-### copyVal()
+# copyVal()
 
 Copy the Matrix elements from _A to _B
 
@@ -110,7 +139,7 @@ Copy the Matrix elements from _A to _B
 void	copyVal(Matrix _A, Matrix _B);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix which want to copy.  
 
@@ -118,7 +147,7 @@ void	copyVal(Matrix _A, Matrix _B);
 
   ** A  matrix's number of rows and columns should be same with _B*
 
-### multiply()
+# multiply()
 
 Multiply Matrix _A and _B  
 
@@ -128,7 +157,7 @@ ex) P = AB
 Matrix multiply(Matrix _A, Matrix _B);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form. (Should be nxn Matrix.)
 
@@ -136,7 +165,7 @@ Matrix multiply(Matrix _A, Matrix _B);
 
   ** A  matrix's number of rows and columns should be same with _B*
 
-### subMat()
+# subMat()
 
 Subtract Matrix _A - _B
 
@@ -146,7 +175,7 @@ ex) P = A - B
 Matrix subMat(Matrix _A, Matrix _B);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form. (Should be nxn Matrix.)
 
@@ -154,7 +183,7 @@ Matrix subMat(Matrix _A, Matrix _B);
 
   ** A  matrix's number of rows and columns should be same with _B*
 
-### xMat()
+# xMat()
 
 Multiply scalar with Matrix
 
@@ -164,12 +193,12 @@ ex) P = c * A
 Matrix xMat(Matrix _A, double _c);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form.
 + _c : Scalar which want to multiply
 
-### volMat()
+# volMat()
 
 Get volume of Matrix
 
@@ -177,6 +206,6 @@ Get volume of Matrix
 double volMat(Matrix _A);
 ```
 
-#### Parameters
+**Parameters**
 
 + _A : Matrix form.
