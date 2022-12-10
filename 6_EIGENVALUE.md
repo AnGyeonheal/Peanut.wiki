@@ -1,4 +1,4 @@
-## eig()
+### eig()
 
 Get EigenValue from Matrix A with **QR decomposition**
 
@@ -43,7 +43,7 @@ EigenValue =
 
 
 
-## eigvec()
+### eigvec()
 
 Get EigenVector from eig() 
 
