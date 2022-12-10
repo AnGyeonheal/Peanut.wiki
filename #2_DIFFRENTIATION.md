@@ -27,3 +27,18 @@ void gradientFunc(double func(const double x), double x[], double dydx[], int m)
 + double x[] : number of X axis
 + dydx[] : gradient number
 + m : times 
+
+# acceleration()
+
+Getting twice differentiated number.
+
+```c++
+void acceleration(double x[], double y[], double dy2dx[], int m)
+```
+
+**Parameters**
+
++ x[] : number of X axis
++ y[] : number of Y axis
++ dy2dx[] : twice differentiated number
++ m : times 
